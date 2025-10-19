@@ -1,3 +1,47 @@
-/started
-/logs
-/.ipynb_checkpoints
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environment folders
+venv/
+env/
+.venv/
+imageclassification/
+Scripts/
+share/
+pyvenv.cfg
+pyvenv-checkpoint.cfg
+
+# Ignore logs and temporary data
+logs/
+*.log
+
+# Ignore model files (optional – keep if small)
+*.h5
+*.pt
+*.pth
+
+# Ignore dataset if large
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore personal images or test files
+*.jpg
+*.jpeg
+*.png
+
+# Ignore config and backup files
+*.cfg
+*.bak
+*.tmp
